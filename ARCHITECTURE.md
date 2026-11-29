@@ -1,5 +1,16 @@
 # Pawtown Nightfall architecture
 
+## Repository layout
+
+The browser entry point is `frontend/src/main.mjs`. The build combines
+`frontend/src/`, `frontend/public/`, and `database/catalog.json` into `dist/`.
+The Node HTTP server in `backend/server.mjs` serves that directory. Vercel
+serves the same build directly. Both expose the playable roster at `/catalog.json`.
+
+The Panda3D client and its authoring tools live in `frontend/desktop/`. They
+read `database/dog_catalog.json` and `database/custom_catalog.json`. Their model
+paths resolve relative to the desktop directory.
+
 ## Simulation and rendering
 
 The Three.js viewport is a rainy, foggy nighttime town. The ten-dog selection
