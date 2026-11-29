@@ -28,3 +28,4 @@ assets/**/*.blend
 frontend/desktop/assets/**/*.glb
 frontend/desktop/assets/**/*.fbx
 frontend/desktop/assets/**/*.blend
+asset-library/
